@@ -1,4 +1,223 @@
 {
-  "days": {},
-  "locations": {}
+  "days": {
+    "2027-02-24": {
+      "title": "Arrive at Kansai → Kyoto"
+    },
+    "2027-02-25": {
+      "title": "Kyoto plum festival → Nagoya"
+    },
+    "2027-02-26": {
+      "title": "Atsuta, Shinmaiko, Osu and Sakae"
+    },
+    "2027-02-27": {
+      "title": "Ado cover concert, Day 1"
+    },
+    "2027-02-28": {
+      "title": "Endoji, Railway Park and concert Day 2"
+    },
+    "2027-03-01": {
+      "title": "Ghibli Park → Kyoto"
+    },
+    "2027-03-02": {
+      "title": "Three World Heritage sites and a ninja show"
+    },
+    "2027-03-03": {
+      "title": "Doll Festival and Higashiyama"
+    },
+    "2027-03-04": {
+      "title": "Flying home"
+    }
+  },
+  "locations": {
+    "1-kix-1": {
+      "name": "Kansai International Airport (KIX)",
+      "description": "Arrive, clear immigration, take the HARUKA to Kyoto (75–80 min).",
+      "price": "HARUKA round trip ¥4,400–4,800 pp"
+    },
+    "1-kyo-2": {
+      "name": "Kyoto Station (first night)",
+      "description": "Hotel near the station (TBC). Light dinner and rest.",
+      "price": "Hotel budget ¥18,000 (1 night)"
+    },
+    "2-kit-1": {
+      "name": "Kitano Tenmangu Plum Festival",
+      "description": "Plum festival and open-air tea ceremony (10:00–15:00), plum garden and market.",
+      "price": "Tea ticket about ¥3,000 (2026 price)"
+    },
+    "2-jon-2": {
+      "name": "Jonangu Shrine (optional)",
+      "description": "Weeping plum and camellia festival; or a Kyoto winter special opening instead.",
+      "price": ""
+    },
+    "2-kyo-3": {
+      "name": "Kyoto Station → Shinkansen to Nagoya",
+      "description": "After dinner, Tokaido Shinkansen (about 35 min) to meet a friend.",
+      "price": "Round trip about ¥11,600–12,000 pp"
+    },
+    "2-ngo-4": {
+      "name": "Nagoya hotel check-in",
+      "description": "Around Meieki or Sakae (TBC), 4 nights.",
+      "price": "Hotel budget ¥72,000 (4 nights)"
+    },
+    "2-com-5": {
+      "name": "Comtech Tower (arcade)",
+      "description": "Arcade near Nagoya Station, open to midnight; 1–1.5 hours.",
+      "price": ""
+    },
+    "3-ats-1": {
+      "name": "Atsuta Shrine",
+      "description": "Treasure hall at 09:00, then the main shrine, great camphor and Nobunaga wall.",
+      "price": "Treasure hall ¥500 (combo ¥800)"
+    },
+    "3-hou-2": {
+      "name": "Horaiken Jingu (eel lunch)",
+      "description": "Register in person (no reservations) for hitsumabushi.",
+      "price": ""
+    },
+    "3-art-3": {
+      "name": "ARTE Museum Nagoya",
+      "description": "Immersive art museum at Shinmaiko, about 90 min.",
+      "price": "About ¥3,400"
+    },
+    "3-osu-4": {
+      "name": "Osu Kannon",
+      "description": "Visit the temple, then the Osu arcades.",
+      "price": ""
+    },
+    "3-aka-5": {
+      "name": "Akamon Street, Osu",
+      "description": "Anime, figures, Gunpla and used toy shops.",
+      "price": ""
+    },
+    "3-shi-6": {
+      "name": "Shirakawa Park",
+      "description": "20–30 min evening walk, then dinner in Sakae / Yabacho.",
+      "price": ""
+    },
+    "3-oas-7": {
+      "name": "Oasis 21",
+      "description": "Rooftop water walkway (until 21:00) and illuminations.",
+      "price": ""
+    },
+    "3-kj-8": {
+      "name": "Game King Joy (optional)",
+      "description": "Second arcade, about an hour if energy allows.",
+      "price": ""
+    },
+    "4-port-1": {
+      "name": "Port Messe merchandise queue",
+      "description": "Official goods queue (assumes 27 Feb; swaps with 28 Feb if drawn).",
+      "price": "Aonami Line ¥360 each way"
+    },
+    "4-port-2": {
+      "name": "Ado cover concert, Day 1",
+      "description": "Doors 15:30, show 17:00. Bring e-ticket app, penlight and ID.",
+      "price": "About ¥11,000 (purchased)"
+    },
+    "4-ngo-3": {
+      "name": "Late supper near Nagoya Station",
+      "description": "Sekai no Yamachan chicken wings (branch TBD).",
+      "price": ""
+    },
+    "5-end-1": {
+      "name": "Endoji Shopping Street",
+      "description": "Komeda breakfast at 09:00, stroll the retro street, back by 11:30.",
+      "price": ""
+    },
+    "5-mag-2": {
+      "name": "SCMAGLEV and Railway Park",
+      "description": "Shinkansen, maglev and model railway; leave by 14:10.",
+      "price": "About ¥1,200"
+    },
+    "5-port-3": {
+      "name": "Ado cover concert, Day 2 (finale)",
+      "description": "Doors 14:30, show 16:00. Be seated by 15:00.",
+      "price": "About ¥11,000 (purchased)"
+    },
+    "5-ngo-4": {
+      "name": "Celebration dinner",
+      "description": "Nagoya Cochin chicken or wagyu yakiniku (restaurant TBD).",
+      "price": ""
+    },
+    "6-ghi-1": {
+      "name": "Ghibli Park",
+      "description": "Store luggage first. Grand Warehouse, Valley of Witches and more; 45–55 min by subway and Linimo.",
+      "price": "¥3,300–7,300"
+    },
+    "6-kyo-2": {
+      "name": "Back to Kyoto (3 nights)",
+      "description": "Collect luggage in Nagoya, Shinkansen to Kyoto (1.5–2 hr in all).",
+      "price": "Hotel budget ¥54,000 (3 nights)"
+    },
+    "7-toj-1": {
+      "name": "To-ji Temple",
+      "description": "Special opening of the pagoda ground floor, Kondo and Kodo.",
+      "price": "¥1,200"
+    },
+    "7-nij-2": {
+      "name": "Nijo Castle",
+      "description": "Ninomaru Palace and garden, then lunch nearby.",
+      "price": "¥1,300"
+    },
+    "7-nin-3": {
+      "name": "Ninna-ji Temple",
+      "description": "Mieido first opening, palace garden and pagoda; leave about 16:15.",
+      "price": "Mieido ¥1,000"
+    },
+    "7-pon-4": {
+      "name": "Pontocho",
+      "description": "Quick dinner.",
+      "price": ""
+    },
+    "7-min-5": {
+      "name": "Minamiza: NARUTO ninja show",
+      "description": "Non-verbal live ninja show; arrive about 18:30.",
+      "price": "¥9,500–20,000"
+    },
+    "8-kam-1": {
+      "name": "Kamigamo Shrine Peach Festival",
+      "description": "Doll floating from 10:30 (2027 times TBC).",
+      "price": "Doll floating ¥500"
+    },
+    "8-shm-2": {
+      "name": "Shimogamo Shrine Nagashi-bina",
+      "description": "Doll floating, Tadasu forest walk, lunch at Demachiyanagi.",
+      "price": ""
+    },
+    "8-san-3": {
+      "name": "Sanjusangendo Spring Peach Day",
+      "description": "Free on 3 March, with flower offerings and gagaku.",
+      "price": "Free"
+    },
+    "8-hit-4": {
+      "name": "Ichihime Hina Festival (Hito-Machi Center)",
+      "description": "Living doll display. Only 200 same-day tickets; may be sold out by 14:45.",
+      "price": "About ¥3,000 (2026 price)"
+    },
+    "8-kiy-5": {
+      "name": "Kiyomizu-dera",
+      "description": "The stage, Otowa waterfall, Sannenzaka and Ninenzaka.",
+      "price": ""
+    },
+    "8-fus-6": {
+      "name": "Fushimi Inari Taisha (optional)",
+      "description": "Thousand torii gates.",
+      "price": ""
+    },
+    "8-kyo-7": {
+      "name": "Farewell dinner and packing",
+      "description": "Souvenirs around Kyoto Station / Kawaramachi; sukiyaki or Kyoto cuisine.",
+      "price": ""
+    },
+    "9-kyo-1": {
+      "name": "Around Kyoto Station",
+      "description": "Check out and last shopping.",
+      "price": ""
+    },
+    "9-kix-2": {
+      "name": "Kansai International Airport (KIX)",
+      "description": "HARUKA direct; check-in and tax refund. Flight 19:25.",
+      "price": ""
+    }
+  }
 }
