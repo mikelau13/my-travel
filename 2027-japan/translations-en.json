@@ -219,14 +219,9 @@
       "description": "About 10 minutes by Keihan from Gion-Shijo. The torii gates are lit after dark and quiet; the upper trail is dim, so bring a phone light. Back at the hotel by about 21:15 to pack.",
       "price": "Free"
     },
-    "9-kit-1": {
-      "name": "Kitano Tenmangu",
-      "description": "City bus 50 from Kyoto Station (about 30 minutes). Free entry; the main hall is a National Treasure. The plum garden opens at 9:00 and is skipped.",
-      "price": "Free"
-    },
     "9-kin-2": {
       "name": "Kinkaku-ji",
-      "description": "World Heritage Site. About 20 minutes on foot from Kitano Tenmangu; enter at the 9:00 opening, about 40 minutes.",
+      "description": "World Heritage Site. Arrive about 8:30, enter at the 9:00 opening, about 40 minutes.",
       "price": "About ¥500"
     },
     "9-ryo-3": {
@@ -248,6 +243,11 @@
       "name": "Inuyama Castle and castle town",
       "description": "Leave Nagoya (Meitetsu) about 8:15, about 30 minutes (estimate), then 10–15 minutes on foot. National Treasure keep, 9:00–17:00 (last entry 16:30). Castle town stroll and lunch, back around 11:45, Nagoya Station 12:30.",
       "price": "Castle ¥1,000 (¥2,000 with Urakuen)"
+    },
+    "9-hon-1": {
+      "name": "Nishi Hongan-ji",
+      "description": "World Heritage Site, opens 5:30, free entry. About 15 minutes on foot from Kyoto Station (estimate). Bus to Kinkaku-ji around 7:45.",
+      "price": "Free"
     }
   }
 }
