@@ -19,13 +19,13 @@
       "title": "Ghibli Park → Kyoto"
     },
     "2027-03-02": {
-      "title": "Three World Heritage sites and a ninja show"
+      "title": "Toji, Nijo Castle, Manga Museum and a ninja show"
     },
     "2027-03-03": {
-      "title": "Doll Festival and Higashiyama"
+      "title": "Doll Festival, Peach Festival and Fushimi Inari at night"
     },
     "2027-03-04": {
-      "title": "Flying home"
+      "title": "Kitano and Kinugasa, then flying home"
     }
   },
   "locations": {
@@ -149,74 +149,104 @@
       "description": "Leave before closing, collect bags in Nagoya, Shinkansen to Kyoto (1.5–2 hr).",
       "price": "Hotel budget ¥54,000 (3 nights)"
     },
+    "9-kix-2": {
+      "name": "Kansai International Airport (KIX)",
+      "description": "HARUKA direct (75–80 min). Arrive by 16:30 for check-in and tax refund.",
+      "price": ""
+    },
     "7-toj-1": {
-      "name": "To-ji Temple",
-      "description": "Special opening of the pagoda ground floor, plus Kondo and Kodo; 1–1.5 hr.",
+      "name": "Toji Temple",
+      "description": "Five-story pagoda ground floor (Kyoto Winter Special Opening), plus the Kondo and Kodo halls. About 1–1.5 hours.",
       "price": "¥1,200"
     },
     "7-nij-2": {
       "name": "Nijo Castle",
-      "description": "Ninomaru Palace and garden, then lunch. Honmaru Palace needs a web booking.",
+      "description": "Ninomaru Palace (open on Tuesdays) and gardens, then lunch nearby. Honmaru Palace needs a separate reservation (optional, opens about 1/31).",
       "price": "¥1,300"
     },
-    "7-nin-3": {
-      "name": "Ninna-ji Temple",
-      "description": "Mieido first opening (entry to 16:00), garden, pagoda. Leave 16:15 for Kawaramachi.",
-      "price": "Mieido ¥1,000"
+    "7-mng-3": {
+      "name": "Kyoto International Manga Museum",
+      "description": "10:00–17:00 (last entry 16:30, closed Wednesdays). The March 2027 exhibition is not announced yet; check around 2/15.",
+      "price": "About ¥1,200 (2026 price)"
     },
-    "7-pon-4": {
+    "7-chi-4": {
+      "name": "Chion-in, Maruyama Park and Hanamikoji",
+      "description": "Exterior of Chion-in only (grounds free, main halls not entered), then through Maruyama Park to Hanamikoji.",
+      "price": "Free"
+    },
+    "7-pon-5": {
       "name": "Pontocho",
-      "description": "Quick ramen or set meal around Pontocho / Shijo; save sukiyaki for tomorrow.",
+      "description": "Quick dinner around Pontocho or Shijo (ramen, set meals). Sukiyaki is saved for tomorrow.",
       "price": ""
     },
-    "7-min-5": {
-      "name": "Minamiza: NARUTO ninja show",
-      "description": "Non-verbal ninja show. Book soon; expected to end between 21:00 and 22:00.",
+    "7-min-6": {
+      "name": "Minamiza: NARUTO Ninja Show",
+      "description": "Non-verbal ninja live show. Book early; expected to end 21:00–22:00.",
       "price": "¥9,500–20,000"
     },
+    "7-yas-7": {
+      "name": "Yasaka Shrine night visit (optional)",
+      "description": "Main hall open 24 hours, west gate lit at night. About 10 minutes on foot from Minamiza; 20–30 minutes there, back at the hotel by 22:30.",
+      "price": "Free"
+    },
     "8-kam-1": {
-      "name": "Kamigamo Shrine Peach Festival",
-      "description": "Peach rite 10:00, doll floating from 10:30 (limited). 2027 times TBC.",
+      "name": "Kamigamo Shrine Peach Blossom Rite",
+      "description": "Rite at 10:00, Nara no Ogawa doll floating from 10:30 (limited). 2027 times not yet announced.",
       "price": "Doll floating ¥500"
     },
     "8-shm-2": {
       "name": "Shimogamo Shrine Nagashi-bina",
-      "description": "About 20 min by bus. Doll floating from 11:00, forest walk, lunch after.",
+      "description": "About 20 minutes by city bus. Doll floating from about 11:20, a walk through Tadasu no Mori, lunch at Demachiyanagi.",
       "price": ""
     },
     "8-san-3": {
-      "name": "Sanjusangendo Spring Peach Day",
-      "description": "Free on 3 March: ikebana and gagaku. Keihan to Shichijo, then 7-min walk.",
+      "name": "Sanjusangendo Peach Festival",
+      "description": "Free on 3/3, with Ikenobo flower offerings and gagaku. Keihan Demachiyanagi to Shichijo, then about 7 minutes on foot. Enter by about 15:00.",
       "price": "Free"
     },
-    "8-hit-4": {
-      "name": "Ichihime Hina Festival (Hito-Machi Center)",
-      "description": "Living doll display. 200 same-day tickets, no booking; may sell out by 14:45.",
-      "price": "About ¥3,000 (2026 price)"
+    "8-kyo-4": {
+      "name": "Kyoto National Museum (optional)",
+      "description": "Special exhibition 'Hina Festival and Dolls' (2/13–3/22, 9:30–17:00, last entry 16:30), across from Sanjusangendo. Adding it pushes Kiyomizu-dera later.",
+      "price": "¥700"
     },
     "8-kiy-5": {
       "name": "Kiyomizu-dera",
-      "description": "The stage, Otowa waterfall, Sannenzaka and Ninenzaka. Open until about 18:00.",
+      "description": "Kiyomizu stage, Otowa Waterfall, Sannenzaka and Ninenzaka. Open until about 18:00.",
       "price": ""
     },
-    "8-fus-6": {
-      "name": "Fushimi Inari Taisha (optional)",
-      "description": "About 10 min by Keihan from Kiyomizu-Gojo. See the torii gates before dusk.",
-      "price": ""
+    "8-din-6": {
+      "name": "Celebration dinner (Gion / Kawaramachi)",
+      "description": "Sukiyaki (candidates: Juniten, WAGYU SUKIYAKI Gion, Gyuzen). Reservation recommended.",
+      "price": "About ¥5,000–20,000 pp"
     },
-    "8-kyo-7": {
-      "name": "Farewell dinner and packing",
-      "description": "Souvenirs, then sukiyaki or Kyoto cuisine. Weigh bags; keep tax-free packs sealed.",
-      "price": ""
+    "8-fus-7": {
+      "name": "Fushimi Inari Taisha at night",
+      "description": "About 10 minutes by Keihan from Gion-Shijo. The torii gates are lit after dark and quiet; the upper trail is dim, so bring a phone light. Back at the hotel by about 21:15 to pack.",
+      "price": "Free"
     },
-    "9-kyo-1": {
-      "name": "Around Kyoto Station",
-      "description": "Check out, last shopping and coffee. Check passport, tickets and purchases.",
-      "price": ""
+    "9-kit-1": {
+      "name": "Kitano Tenmangu",
+      "description": "City bus 50 from Kyoto Station (about 30 minutes). Free entry; the main hall is a National Treasure. The plum garden opens at 9:00 and is skipped.",
+      "price": "Free"
     },
-    "9-kix-2": {
-      "name": "Kansai International Airport (KIX)",
-      "description": "HARUKA direct (75–80 min). Arrive by 16:30 for check-in and tax refund.",
+    "9-kin-2": {
+      "name": "Kinkaku-ji",
+      "description": "World Heritage Site. About 20 minutes on foot from Kitano Tenmangu; enter at the 9:00 opening, about 40 minutes.",
+      "price": "About ¥500"
+    },
+    "9-ryo-3": {
+      "name": "Ryoan-ji",
+      "description": "World Heritage Site. Opens 8:00 in March; the dry rock garden.",
+      "price": "About ¥600"
+    },
+    "9-nin-4": {
+      "name": "Ninna-ji",
+      "description": "World Heritage Site. About 10 minutes on foot from Ryoan-ji; grounds free, Goten (¥800) skipped. Drop it if time is short.",
+      "price": "Grounds free"
+    },
+    "9-kyo-5": {
+      "name": "Kyoto Station: lunch and souvenirs",
+      "description": "JR bus from Ninna-ji to Kyoto Station (about 30 minutes). Lunch, souvenirs and luggage, then HARUKA at 14:30–15:00.",
       "price": ""
     }
   }
