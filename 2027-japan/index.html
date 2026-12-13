@@ -574,9 +574,11 @@
 
         // ── Data loading ─────────────────────────────────────────────
         async function loadData() {
+            // 加 timestamp 避免瀏覽器用舊 cache
+            const v = Date.now();
             const [dataRes, enRes] = await Promise.all([
-                fetch('data.json'),
-                fetch('translations-en.json')
+                fetch(`data.json?v=${v}`),
+                fetch(`translations-en.json?v=${v}`)
             ]);
             const data = await dataRes.json();
             translationsEn = await enRes.json();
